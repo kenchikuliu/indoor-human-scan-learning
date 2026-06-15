@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local data and experiment outputs
+data/
+outputs/
+checkpoints/
+runs/
+logs/
+
+# Large or redistributed source PDFs should stay local unless explicitly approved.
+references/*.pdf
+references/*.txt
